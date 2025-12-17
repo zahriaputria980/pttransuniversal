@@ -33,6 +33,9 @@ export const metadata: Metadata = {
     title: "Z.ai Code Scaffold",
     description: "AI-powered development with modern React stack",
   },
+  other: {
+    "facebook-domain-verification": "3tr5royhpqolxvnvlw0he9w67j343h",
+  },
 };
 
 export default function RootLayout({
